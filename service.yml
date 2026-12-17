@@ -13,8 +13,8 @@ labels:
 # same ZODB release as its clients.
 options:
 - version: '2.6'
-  tag: 2.6-r1
-  digest: sha256:76b0b2b432cfc0cefa8167b74e1f28e7556b7da617dffd578ed1d48e62f12fe0
+  tag: 2.6-r2
+  digest: sha256:d8ccc0f79544349e70dc70b3e63b9b012aea5a606b8a8bb18d7a8c485a044b9d
   default: true
 
 # Only SENAITE clients in the app connect.
